@@ -8,7 +8,6 @@ import secrets
 import threading
 import urllib.parse
 import webbrowser
-
 import pandas as pd
 from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.tree import DecisionTreeClassifier, export_text
@@ -71,7 +70,7 @@ def siapkan_data(csv_path):
     return df, (round(a, 2), round(b, 2))
 
 
-# latih dan evaluasi
+# latih model dan evaluasi
 def latih(csv_path, tampil=True):
     df, ambang = siapkan_data(csv_path)
     X, y = df[FITUR_MODEL], df["label"].astype(str)
