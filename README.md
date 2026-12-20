@@ -36,7 +36,7 @@ Proyek akhir mata kuliah Artificial Intelligence. [Isi: nama penulis / kelompok,
 .
 ├── distraction_tracker.py   # program utama
 ├── ui_distraction_tracker.html      # tampilan web (dibuka otomatis oleh program)
-├── requirements.txt                 # daftar library
+├── student_productivity_distraction_dataset_20000.csv               # datasetnya
 └── README.md
 ```
 
