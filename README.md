@@ -11,8 +11,6 @@ Proyek akhir mata kuliah Artificial Intelligence. [Isi: nama penulis / kelompok,
 - [Instalasi dari nol](#instalasi-dari-nol)
 - [Menjalankan program](#menjalankan-program)
 - [Hasil](#hasil)
-- [Keterbatasan](#keterbatasan)
-- [Masalah umum](#masalah-umum)
 
 ## Cara kerja singkat
 
@@ -36,7 +34,7 @@ Proyek akhir mata kuliah Artificial Intelligence. [Isi: nama penulis / kelompok,
 
 ```
 .
-├── distraction_tracker_sklearn.py   # program utama
+├── distraction_tracker.py   # program utama
 ├── ui_distraction_tracker.html      # tampilan web (dibuka otomatis oleh program)
 ├── requirements.txt                 # daftar library
 └── README.md
@@ -159,25 +157,3 @@ Diuji dengan scikit-learn 1.9.1 dan pandas 3.0.6, split 80/20 dengan seed 42:
 | Pengaruh fitur | hiburan_efektif 63,5%, jam belajar 25,7%, HP 10,8% |
 
 Akurasi latih dan uji hampir sama, jadi pohon tidak overfitting.
-
-## Keterbatasan
-
-- **Label berasal dari rumus**, bukan pengukuran distraksi nyata. Akurasi menunjukkan seberapa baik pohon meniru aturan pelabelan, bukan seberapa baik ia menebak distraksi sebenarnya.
-- **Bobot rumus adalah asumsi** (misalnya YouTube 0,5 dan HP 0,25). Bobot bisa diubah di `BOBOT` pada `distraction_tracker_sklearn.py`.
-- **Dataset kemungkinan sintetis**, sehingga polanya belum tentu mewakili mahasiswa sungguhan.
-
-## Masalah umum
-
-| Pesan atau gejala | Penyebab dan solusi |
-|---|---|
-| `python is not recognized` | Python belum ada di PATH. Pasang ulang dan centang "Add python.exe to PATH", atau pakai `py` (Windows) atau `python3` (macOS/Linux). |
-| `pip is not recognized` | Pakai `python -m pip install -r requirements.txt`. |
-| `ModuleNotFoundError: No module named 'sklearn'` | Library belum terpasang di Python yang dipakai. Aktifkan virtual environment lalu jalankan `pip install -r requirements.txt`. |
-| `FileNotFoundError ... student_productivity_distraction_dataset_20000.csv` | File dataset belum ada di folder proyek, atau namanya berbeda. Taruh di folder yang sama atau pakai `--csv`. |
-| `[!] File UI tidak ditemukan` | `ui_distraction_tracker.html` harus berada di folder yang sama dengan program. |
-| Browser tidak terbuka | Salin alamat `http://127.0.0.1:...` dari terminal ke browser secara manual. |
-| Halaman UI menampilkan "terputus" | Program di terminal sudah berhenti. Jalankan ulang. |
-
-## Lisensi
-
-[Isi: lisensi yang dipilih, misalnya MIT]
